@@ -10,7 +10,7 @@
 
 ## 게임 둘러보기
 
-네 게임의 실제 플레이 화면이에요. 이미지를 누르면 크게 볼 수 있어요.
+네 게임의 짧은 플레이 영상이에요. 화면을 누르면 크게 볼 수 있어요.
 
 <table>
   <tr>
@@ -18,8 +18,22 @@
     <th width="50%" align="center">팝토리</th>
   </tr>
   <tr>
-    <td align="center"><a href="https://raw.githubusercontent.com/gametori/.github/main/profile/assets/veloce.webp"><img src="https://raw.githubusercontent.com/gametori/.github/main/profile/assets/veloce.webp" width="100%" alt="코스타 아주라에서 빨간 포뮬러 머신이 파란 차를 추월하는 모습"></a></td>
-    <td align="center"><a href="https://raw.githubusercontent.com/gametori/.github/main/profile/assets/poptori.webp"><img src="https://raw.githubusercontent.com/gametori/.github/main/profile/assets/poptori.webp" width="100%" alt="팝토리 59라운드에서 다람쥐 타워와 비행기가 도토리 언덕의 풍선을 터뜨리는 모습"></a></td>
+    <td align="center">
+      <a href="https://raw.githubusercontent.com/gametori/.github/main/profile/assets/veloce-play.webp">
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/gametori/.github/main/profile/assets/veloce.webp">
+          <img src="https://raw.githubusercontent.com/gametori/.github/main/profile/assets/veloce-play.webp" width="100%" alt="F1 추월과 랠리카의 빗길 드리프트, 몬주익 유턴">
+        </picture>
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://raw.githubusercontent.com/gametori/.github/main/profile/assets/poptori-play.webp">
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/gametori/.github/main/profile/assets/poptori.webp">
+          <img src="https://raw.githubusercontent.com/gametori/.github/main/profile/assets/poptori-play.webp" width="100%" alt="도토리 언덕 59라운드에서 다람쥐 타워와 비행기가 풍선을 터뜨리는 장면">
+        </picture>
+      </a>
+    </td>
   </tr>
   <tr>
     <td align="center">F1에서는 다섯 대와 순위를 겨루고, 랠리에서는 비 내리는 숲길과 몬주익 시가지를 달려요.</td>
@@ -30,8 +44,22 @@
     <th align="center">농장 이야기</th>
   </tr>
   <tr>
-    <td align="center"><a href="https://raw.githubusercontent.com/gametori/.github/main/profile/assets/lighthouse.webp"><img src="https://raw.githubusercontent.com/gametori/.github/main/profile/assets/lighthouse.webp" width="100%" alt="밀물 등대의 열 번째 공격에서 갈매기와 불가사리가 빨간 등대로 다가오는 모습"></a></td>
-    <td align="center"><a href="https://raw.githubusercontent.com/gametori/.github/main/profile/assets/farm.webp"><img src="https://raw.githubusercontent.com/gametori/.github/main/profile/assets/farm.webp" width="100%" alt="농장 이야기의 여름 농장에서 집과 닭장 사이 해바라기밭 앞에 선 농부"></a></td>
+    <td align="center">
+      <a href="https://raw.githubusercontent.com/gametori/.github/main/profile/assets/lighthouse-play.webp">
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/gametori/.github/main/profile/assets/lighthouse.webp">
+          <img src="https://raw.githubusercontent.com/gametori/.github/main/profile/assets/lighthouse-play.webp" width="100%" alt="등대로 다가오는 갈매기와 소라게를 쇠뇌와 대포로 막는 장면">
+        </picture>
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://raw.githubusercontent.com/gametori/.github/main/profile/assets/farm-play.webp">
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/gametori/.github/main/profile/assets/farm.webp">
+          <img src="https://raw.githubusercontent.com/gametori/.github/main/profile/assets/farm-play.webp" width="100%" alt="여름 농장에서 해바라기를 수확하고 토마토에 물을 주는 농부">
+        </picture>
+      </a>
+    </td>
   </tr>
   <tr>
     <td align="center">바다 위로 길을 잇고 쇠뇌와 대포를 세워요. 갈매기와 불가사리로부터 등대를 지켜요.</td>
