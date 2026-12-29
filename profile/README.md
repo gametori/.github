@@ -66,14 +66,14 @@
     <td align="center">계절에 맞춰 작물을 키워요. 밭에 물을 주고 나면 마을로 나가 이웃들과 이야기를 나눠요.</td>
   </tr>
   <tr>
-    <th colspan="2" align="center">마지막 노을</th>
+    <th colspan="2" align="center"><a href="https://github.com/gametori/dreadnought">마지막 노을</a></th>
   </tr>
   <tr>
     <td colspan="2" align="center">
-      <a href="https://raw.githubusercontent.com/gametori/.github/main/profile/assets/dreadnought-play.webp">
+      <a href="https://raw.githubusercontent.com/gametori/.github/main/profile/assets/dreadnought-play.webp?v=2">
         <picture>
           <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/gametori/.github/main/profile/assets/dreadnought.webp">
-          <img src="https://raw.githubusercontent.com/gametori/.github/main/profile/assets/dreadnought-play.webp" width="50%" alt="노을 진 바다 위에서 전투기로 1,500m 공중 전함의 동력 장치를 격파하고 선체를 스쳐 지나가는 장면">
+          <img src="https://raw.githubusercontent.com/gametori/.github/main/profile/assets/dreadnought-play.webp?v=2" width="50%" alt="노을 진 바다 위에서 전투기로 1,500m 공중 전함의 동력 장치를 격파하고 선체를 스쳐 지나가는 장면">
         </picture>
       </a>
     </td>
@@ -93,7 +93,7 @@
 | 팝토리 | 브라우저 (WebGL 2) | [실행 방법](https://github.com/gametori/poptori#실행) |
 | 밀물 등대 | Mac (Apple Silicon) | [개발 버전](https://github.com/gametori/rogue-tower/tree/poc) |
 | 농장 이야기 | Mac (Apple Silicon) · 브라우저 | [프로젝트](https://github.com/gametori/farm-game) · [설치 파일](https://github.com/gametori/farm-game/releases/latest) |
-| 마지막 노을 | Mac (Apple Silicon) | [실행 방법](https://github.com/gametori/dreadnought#실행) |
+| 마지막 노을 | Mac (Apple Silicon) | [실행 방법](https://github.com/gametori/dreadnought#실행) · [설치 파일](https://github.com/gametori/dreadnought/releases/latest) |
 
 ## 겜토리 홈
 
