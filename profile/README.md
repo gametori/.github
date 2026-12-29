@@ -10,7 +10,7 @@
 
 ## 게임 둘러보기
 
-네 게임의 짧은 플레이 영상이에요. 화면을 누르면 크게 볼 수 있어요.
+다섯 게임의 짧은 플레이 영상이에요. 화면을 누르면 크게 볼 수 있어요.
 
 <table>
   <tr>
@@ -65,6 +65,22 @@
     <td align="center">바다 위로 길을 잇고 쇠뇌와 대포를 세워요. 갈매기와 불가사리로부터 등대를 지켜요.</td>
     <td align="center">계절에 맞춰 작물을 키워요. 밭에 물을 주고 나면 마을로 나가 이웃들과 이야기를 나눠요.</td>
   </tr>
+  <tr>
+    <th colspan="2" align="center">마지막 노을</th>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <a href="https://raw.githubusercontent.com/gametori/.github/main/profile/assets/dreadnought-play.webp">
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/gametori/.github/main/profile/assets/dreadnought.webp">
+          <img src="https://raw.githubusercontent.com/gametori/.github/main/profile/assets/dreadnought-play.webp" width="50%" alt="노을 진 바다 위에서 전투기로 1,500m 공중 전함의 동력 장치를 격파하고 선체를 스쳐 지나가는 장면">
+        </picture>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">노을 진 바다 위에서 전투기를 몰아요. 1,500m 공중 전함의 동력 장치를 부수고 심장부를 격파해요.</td>
+  </tr>
 </table>
 
 ## 게임 저장소
@@ -77,6 +93,7 @@
 | 팝토리 | 브라우저 (WebGL 2) | [실행 방법](https://github.com/gametori/poptori#실행) |
 | 밀물 등대 | Mac (Apple Silicon) | [개발 버전](https://github.com/gametori/rogue-tower/tree/poc) |
 | 농장 이야기 | Mac (Apple Silicon) · 브라우저 | [프로젝트](https://github.com/gametori/farm-game) · [설치 파일](https://github.com/gametori/farm-game/releases/latest) |
+| 마지막 노을 | Mac (Apple Silicon) | [실행 방법](https://github.com/gametori/dreadnought#실행) |
 
 ## 겜토리 홈
 
